@@ -1,0 +1,18 @@
+# RAG chatbot dependencies -- everything runs locally, no API keys needed.
+
+# UI
+streamlit>=1.38.0
+
+# Step 1: PDF text extraction (imported in Python as `fitz`)
+pymupdf>=1.24.0
+
+# Step 3: sentence-transformers/all-MiniLM-L6-v2 embeddings
+sentence-transformers>=3.0.0
+
+# Steps 4-5: Qdrant vector database client.
+# The [fastembed] extra is NOT used -- we embed ourselves, on purpose.
+qdrant-client>=1.12.0
+
+# Step 7: google/flan-t5-small via Hugging Face Transformers
+transformers>=4.44.0
+torch>=2.4.0

@@ -1,0 +1,5 @@
+# This folder holds:
+#   - sample PDFs you want to keep around
+#   - data/qdrant_storage/  -> the on-disk database created by embedded Qdrant
+#
+# Both are local artifacts; only this placeholder is meant to be committed.
